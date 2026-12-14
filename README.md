@@ -58,7 +58,6 @@
 </tr>
 </table>
 
-## 그 밖의 프로젝트와 학습 기록
+## 학습 기록
 
-- [무인 장비 대여 시스템](https://github.com/hyeon9654/miniproject2) · Java와 JDBC로 고장·파손 신고를 저장하는 기능을 구현했습니다.
 - [Java·JDBC](https://github.com/hyeon9654/2026_BACKEND) · [Spring Boot](https://github.com/hyeon9654/springweb) · [Python](https://github.com/hyeon9654/python) · [JavaScript·프론트엔드](https://github.com/hyeon9654/2026_FRONTEND)
